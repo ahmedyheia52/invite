@@ -69,21 +69,21 @@ html.js .a-up.in{opacity:1}
   -webkit-mask-image:radial-gradient(closest-side,#000 44%,rgba(0,0,0,.3) 70%,transparent 86%);
   mask-image:radial-gradient(closest-side,#000 44%,rgba(0,0,0,.3) 70%,transparent 86%);
   opacity:.62;will-change:transform}
-.cover-in{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;justify-content:space-between;
-  padding:calc(env(safe-area-inset-top) + 34px) 26px calc(env(safe-area-inset-bottom) + 26px)}
+.cover-in{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;justify-content:center;
+  padding:calc(env(safe-area-inset-top) + 4vh) 24px calc(env(safe-area-inset-bottom) + 6vh)}
 .cover-top{display:flex;align-items:flex-start;justify-content:space-between;gap:14px}
 .cover-top .meta{font-family:var(--serif);font-size:9.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--sage);
   line-height:2.2;direction:ltr}
-.cover-names{text-align:center;margin-top:1vh}
-.thread{width:1px;height:54px;margin:0 auto;background:linear-gradient(180deg,rgba(176,141,79,0),rgba(176,141,79,.75))}
-.cover-names .n{font-family:var(--names);font-weight:700;font-size:clamp(34px,10.4vw,46px);line-height:1.5;
+.cover-names{text-align:center;margin:0}
+.thread{width:1px;height:46px;margin:16px auto 26px;background:linear-gradient(180deg,rgba(176,141,79,0),rgba(176,141,79,.75))}
+.cover-names .n{font-family:var(--names);font-weight:700;font-size:clamp(36px,11.2vw,50px);line-height:1.5;
   color:var(--sage-d);letter-spacing:0}
 .cover-names .sc{font-family:var(--script);font-size:21px;color:var(--gold);margin-top:-4px}
 .cover-names .d{font-family:var(--serif);font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);
-  margin-top:12px;direction:ltr}
-.cover-mid{display:flex;flex-direction:column;align-items:center;gap:18px;margin-top:auto}
+  margin-top:14px;direction:ltr}
+.cover-mid{display:flex;flex-direction:column;align-items:center;gap:0;margin-top:0}
 .env-stage{position:relative;width:100%;display:flex;justify-content:center;perspective:1200px}
-.env{position:relative;width:min(292px,78vw);aspect-ratio:1.5;transform:rotate(-1.6deg);
+.env{position:relative;width:min(332px,86vw);aspect-ratio:1.5;transform:rotate(-1.6deg);
   cursor:pointer;outline:none;will-change:transform}
 .env-shadow{position:absolute;inset:auto 8% -14px 8%;height:26px;border-radius:50%;
   background:radial-gradient(closest-side,rgba(90,74,44,.28),transparent 72%);filter:blur(3px)}
@@ -110,9 +110,9 @@ html.js .a-up.in{opacity:1}
   box-shadow:0 6px 10px -6px rgba(90,74,44,.35)}
 .flap-in{transform:rotateX(180deg);background:linear-gradient(180deg,#EFE1C4,#F7EEDA 70%,#FCF7E9)}
 .env.open .env-flap{transform:rotateX(-172deg)}
-.env-ribbon{position:absolute;top:53%;left:0;right:0;height:15px;z-index:5;display:flex}
+.env-ribbon{position:absolute;top:53%;left:3px;right:3px;height:15px;z-index:5;display:flex}
 .env-ribbon i{flex:1;background:linear-gradient(180deg,#C6D2B6,#9FAF8C 48%,#7C8E69);
-  box-shadow:0 2px 6px -2px rgba(60,72,48,.55),inset 0 1px 0 rgba(255,255,255,.5);
+  box-shadow:0 1px 3px -1px rgba(60,72,48,.4),inset 0 1px 0 rgba(255,255,255,.5);
   transition:transform .72s cubic-bezier(.5,0,.4,1),opacity .5s ease}
 .env-ribbon .l{transform-origin:100% 50%}
 .env-ribbon .r{transform-origin:0 50%}
@@ -368,7 +368,6 @@ html.js .a-up.in{opacity:1}
         <p class="env-hint">اضغط لفتح الدعوة</p>
       </div>
     </div>
-    <div class="cover-bot"><span>قاعة الأندلس — المنيا</span><span>١٢ فبراير ٢٠٢٧</span></div>
   </div>
 </div>
 
