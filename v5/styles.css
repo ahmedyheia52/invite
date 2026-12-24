@@ -1,4 +1,8 @@
-@font-face{font-family:D;src:url(assets/d.woff2)}@font-face{font-family:T;src:url(assets/t.woff2)}
+@font-face{font-family:D;src:url(assets/amiri-700-arabic.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Names;src:url(assets/aref-700-arabic.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Script;src:url(assets/vibes-400-latin.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:T;src:url(assets/plex-400-arabic.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:T;src:url(assets/plex-600-arabic.woff2) format("woff2");font-weight:600;font-display:swap}
 :root{--i:#f5f0e3;--s:#465642;--g:#a88f55}
 *{box-sizing:border-box;margin:0}[hidden]{display:none!important}
 body{font:17px/1.9 T,Tahoma,sans-serif;color:var(--s);background:var(--i) repeating-linear-gradient(97deg,transparent 0 3px,#a88f550b 3px 4px);overflow-x:clip}
@@ -55,3 +59,21 @@ footer{text-align:center;padding:60px 20px;border-top:1px solid var(--g)}
 
 #thanks:focus,#thanks:focus-visible{outline:none}
 #track img{width:74vw;max-width:330px}
+
+/* ---- font + rhythm corrections ---- */
+h1,.names{font-family:Names,D,serif;font-weight:700;letter-spacing:0;line-height:1.55}
+.label{font-family:D;font-size:1.35rem;line-height:1.9;letter-spacing:0;display:block}
+.cd{display:block;font-size:.95rem;line-height:2.05;letter-spacing:0;margin-bottom:4px}
+.enter{letter-spacing:0;line-height:1.9}
+.peek b{font-family:Names,D;letter-spacing:0}
+.peek em{font-family:Script,cursive;font-style:normal;letter-spacing:.02em}
+#thanks{position:relative;z-index:2}
+#thanks h3{font-family:D;font-size:1.55rem;line-height:1.9;margin:0 0 4px;letter-spacing:0}
+#thanks p{position:relative;z-index:2;margin:2px 0}
+.box h2,.box form,.box .rule{position:relative;z-index:2}
+.box .rule{margin:6px 0 16px;width:88px}
+.petals{z-index:0}
+
+.names{display:block;margin:12px 0 18px}
+.label{margin-top:4px}
+.petals{pointer-events:none}
